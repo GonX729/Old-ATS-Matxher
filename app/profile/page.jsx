@@ -174,7 +174,7 @@ function ProfileEditor() {
     <div className="mx-auto max-w-3xl space-y-4">
       <div>
         <h1 className="text-2xl font-bold tracking-tight">Your master profile</h1>
-        <p className="mt-1 text-sm text-ink-soft">Everything Instanhire may say about you comes from here. Add more projects than fit on one page — each application picks the relevant ones.</p>
+        <p className="mt-1 text-sm text-ink-soft">Everything InstanHire may say about you comes from here. Add more projects than fit on one page — each application picks the relevant ones.</p>
       </div>
       {next && <Alert tone="info">Fill in the basics and save — you’ll go straight back to tailoring. Only your name, education and at least one project or experience are needed.</Alert>}
 

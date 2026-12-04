@@ -1,4 +1,4 @@
-# RoleDraft
+# InstanHire
 
 Tailor a fresher's resume to one specific job. You paste a job link or description and see the employer's requirements, quoted from the posting. Each requirement is matched against your own profile, and you review suggested bullets before anything is used. You then export a single-column PDF and its LaTeX source, saved with the exact job you applied to.
 

@@ -1,5 +1,5 @@
 # Full app image: Next.js + pdflatex + poppler (pdftotext). Also usable for the LaTeX service:
-#   docker run ... roledraft node scripts/latex-service.mjs
+#   docker run ... instanhire node scripts/latex-service.mjs
 FROM node:22-bookworm-slim AS base
 RUN apt-get update && apt-get install -y --no-install-recommends \
       texlive-latex-base texlive-latex-recommended texlive-latex-extra texlive-fonts-recommended lmodern \

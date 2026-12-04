@@ -74,7 +74,7 @@ export default function Shell({ children }) {
             <Link href="/" className="flex items-center gap-2.5 px-2 pt-1 font-semibold tracking-tight text-white">
               <span aria-hidden className="grid h-8 w-8 place-items-center rounded-xl bg-cobalt-200 text-sm font-bold text-cobalt-800">Ih</span>
               <div>
-                <div className="text-[15px] font-bold leading-tight text-white">Instanhire</div>
+                <div className="text-[15px] font-bold leading-tight text-white">InstanHire</div>
                 <div className="text-[11px] font-medium text-emerald-100/80">ATS &amp; Resume Studio</div>
               </div>
             </Link>
@@ -115,7 +115,7 @@ export default function Shell({ children }) {
           <div className="flex h-14 items-center gap-3 px-4">
             <Link href="/" className="flex items-center gap-2 font-semibold tracking-tight text-ink">
               <span aria-hidden className="grid h-7 w-7 place-items-center rounded-lg bg-cobalt-700 text-[13px] font-bold text-white">Ih</span>
-              <span>Instanhire</span>
+              <span>InstanHire</span>
             </Link>
             <div className="ml-auto flex items-center gap-2 text-sm">
               {user === undefined ? null : user ? (
