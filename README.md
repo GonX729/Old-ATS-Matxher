@@ -34,11 +34,6 @@ npm run dev
 
 Open `http://localhost:3000`. Leave `OPENROUTER_API_KEY` empty to run in rule-based demo mode.
 
-## Docker
-
-```bash
-SESSION_SECRET=<32+ random characters> docker compose up --build
-```
 
 ## Key environment variables
 
