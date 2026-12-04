@@ -1,0 +1,108 @@
+{
+  "contact": {
+    "name": "Ananya Rao",
+    "email": "ananya.rao.dev@example.com",
+    "phone": "+91 98765 43210",
+    "location": "Pune, Maharashtra",
+    "links": [
+      { "id": "lnk_gh", "label": "GitHub", "url": "https://github.com/ananya-rao-dev" },
+      { "id": "lnk_li", "label": "LinkedIn", "url": "https://www.linkedin.com/in/ananya-rao-dev/" },
+      { "id": "lnk_pf", "label": "Portfolio", "url": "ananyarao.example.dev" }
+    ]
+  },
+  "education": [
+    {
+      "id": "edu_btech",
+      "institution": "Narmada Institute of Technology, Pune",
+      "degree": "B.Tech",
+      "field": "Computer Science and Engineering",
+      "location": "Pune",
+      "startYear": "2022",
+      "endYear": "2026",
+      "status": "expected",
+      "score": "CGPA 8.4/10",
+      "coursework": ["Data Structures & Algorithms", "DBMS", "Operating Systems", "Computer Networks"]
+    }
+  ],
+  "experience": [
+    {
+      "id": "exp_kirana",
+      "kind": "internship",
+      "organization": "Kiranakart Technologies",
+      "title": "Backend Engineering Intern",
+      "location": "Remote",
+      "start": "May 2025",
+      "end": "Jul 2025",
+      "bullets": [
+        { "id": "exp_kirana_b1", "text": "Wrote Express.js endpoints for the order-tracking dashboard used by the customer support team" },
+        { "id": "exp_kirana_b2", "text": "Added Jest unit tests for the coupon service, raising its line coverage from 40% to 72%" },
+        { "id": "exp_kirana_b3", "text": "Helped move nightly cron jobs to a BullMQ queue under a senior engineer's guidance" }
+      ]
+    }
+  ],
+  "projects": [
+    {
+      "id": "prj_saarthi",
+      "kind": "personal",
+      "title": "Saarthi – WhatsApp AI Tutor for Class 10 Science Students Preparing for CBSE Board Exams",
+      "url": "https://github.com/ananya-rao-dev/saarthi-whatsapp-tutor",
+      "tech": ["Node.js", "n8n", "OpenAI API", "MongoDB"],
+      "summary": "A WhatsApp chatbot that answers Class 10 science doubts in simple English and Hindi.",
+      "role": "Solo",
+      "date": "2025",
+      "contributions": [
+        { "id": "prj_saarthi_c1", "text": "Built a WhatsApp AI tutor using Node.js and n8n" },
+        { "id": "prj_saarthi_c2", "text": "Stored each student's chat history in MongoDB so answers keep context across sessions" }
+      ]
+    },
+    {
+      "id": "prj_placemate",
+      "kind": "personal",
+      "title": "PlaceMate – Placement Drive Tracker",
+      "url": "https://github.com/ananya-rao-dev/placemate",
+      "tech": ["React", "Tailwind CSS", "Firebase"],
+      "summary": "A dashboard for students to track campus placement drives.",
+      "role": "Solo",
+      "date": "2024",
+      "contributions": [
+        { "id": "prj_placemate_c1", "text": "Built a responsive React dashboard listing 120+ placement drives with filters by branch & CTC" },
+        { "id": "prj_placemate_c2", "text": "Added Firebase Auth email login so students could save drives they applied to" }
+      ]
+    },
+    {
+      "id": "prj_canteen",
+      "kind": "academic",
+      "title": "Campus Canteen Queue Predictor",
+      "url": "",
+      "tech": ["Python", "Flask", "scikit-learn"],
+      "summary": "Third-year mini project predicting canteen rush hours.",
+      "role": "ML model (team of 3)",
+      "date": "2024",
+      "contributions": [
+        { "id": "prj_canteen_c1", "text": "Trained a linear regression model on 6 weeks of canteen footfall data" },
+        { "id": "prj_canteen_c2", "text": "Contributed to the Flask API that served predictions to the team's web page" }
+      ]
+    }
+  ],
+  "skills": [
+    { "id": "sk_cpp", "name": "C++", "category": "Languages" },
+    { "id": "sk_js", "name": "JavaScript", "category": "Languages" },
+    { "id": "sk_ts", "name": "TypeScript", "category": "Languages" },
+    { "id": "sk_py", "name": "Python", "category": "Languages" },
+    { "id": "sk_node", "name": "Node.js", "category": "Backend" },
+    { "id": "sk_express", "name": "Express.js", "category": "Backend" },
+    { "id": "sk_mongo", "name": "MongoDB", "category": "Backend" },
+    { "id": "sk_react", "name": "React", "category": "Frontend" },
+    { "id": "sk_tailwind", "name": "Tailwind CSS", "category": "Frontend" },
+    { "id": "sk_htmlcss", "name": "HTML & CSS", "category": "Frontend" },
+    { "id": "sk_git", "name": "Git", "category": "Tools" },
+    { "id": "sk_jest", "name": "Jest", "category": "Tools" },
+    { "id": "sk_firebase", "name": "Firebase", "category": "Tools" }
+  ],
+  "certifications": [
+    { "id": "cert_aws", "name": "AWS Cloud Practitioner Essentials (course completion)", "issuer": "AWS Skill Builder", "date": "2024", "url": "" }
+  ],
+  "achievements": [
+    { "id": "ach_sih", "text": "Top 10 of 180 teams in the internal round of Smart India Hackathon 2024" }
+  ]
+}

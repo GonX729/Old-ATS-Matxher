@@ -1,0 +1,63 @@
+{
+  "contact": {
+    "name": "Rohan D'Souza",
+    "email": "rohan_dsouza@example.in",
+    "phone": "+91 91234 56789",
+    "location": "Mangaluru, Karnataka",
+    "links": [{ "id": "lnk_gh", "label": "GitHub", "url": "github.com/rohan-dsouza_27" }]
+  },
+  "education": [
+    {
+      "id": "edu_be",
+      "institution": "Coastal College of Engineering",
+      "degree": "B.E.",
+      "field": "Information Science",
+      "location": "Mangaluru",
+      "startYear": "2023",
+      "endYear": "2027",
+      "status": "expected",
+      "score": "78%",
+      "coursework": []
+    }
+  ],
+  "experience": [],
+  "projects": [
+    {
+      "id": "prj_notes",
+      "kind": "personal",
+      "title": "QuickNotes – Markdown Notes App",
+      "url": "https://github.com/rohan-dsouza_27/quicknotes?tab=readme#setup",
+      "tech": ["React", "TypeScript", "CSS Modules"],
+      "summary": "A small notes app with Markdown preview.",
+      "role": "Solo",
+      "date": "2025",
+      "contributions": [
+        { "id": "prj_notes_c1", "text": "Built the editor and live Markdown preview in React with TypeScript" },
+        { "id": "prj_notes_c2", "text": "Made the layout usable on 360px-wide phones using CSS Modules and media queries" }
+      ]
+    },
+    {
+      "id": "prj_weather",
+      "kind": "coursework",
+      "title": "Weather Dashboard",
+      "url": "",
+      "tech": ["JavaScript", "HTML", "CSS", "OpenWeather API"],
+      "summary": "Web-technologies lab assignment.",
+      "role": "",
+      "date": "2024",
+      "contributions": [
+        { "id": "prj_weather_c1", "text": "Fetched forecasts from the OpenWeather REST API and showed a 5-day view" }
+      ]
+    }
+  ],
+  "skills": [
+    { "id": "sk_js", "name": "JavaScript", "category": "Languages" },
+    { "id": "sk_ts", "name": "TypeScript", "category": "Languages" },
+    { "id": "sk_c", "name": "C", "category": "Languages" },
+    { "id": "sk_react", "name": "React", "category": "Frontend" },
+    { "id": "sk_css", "name": "CSS", "category": "Frontend" },
+    { "id": "sk_git", "name": "Git", "category": "Tools" }
+  ],
+  "certifications": [],
+  "achievements": []
+}

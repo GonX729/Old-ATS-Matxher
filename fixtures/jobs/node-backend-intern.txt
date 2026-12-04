@@ -1,0 +1,28 @@
+Paytrail Labs – Backend Developer Intern (Node.js)
+Location: Bengaluru (on-site)
+Duration: 6 months, starting January 2026
+Stipend: ₹25,000 per month
+
+About us
+Paytrail Labs builds payment reconciliation software for small Indian businesses.
+
+What you'll do
+- Build and maintain REST APIs for our merchant dashboard
+- Write unit tests for new endpoints
+- Work with senior engineers to debug production issues
+
+Requirements
+- Strong fundamentals in JavaScript and Node.js
+- Experience building REST APIs with Express.js
+- Working knowledge of PostgreSQL
+- Familiarity with Git and pull-request based workflows
+
+Nice to have
+- Exposure to Docker
+- Experience writing unit tests with Jest or Mocha
+- Understanding of message queues such as RabbitMQ or BullMQ
+
+Eligibility
+- Open to students graduating in 2026 or 2027
+- B.Tech/B.E. in Computer Science, IT or a related branch
+- Must be able to work from our Bengaluru office for the full 6 months

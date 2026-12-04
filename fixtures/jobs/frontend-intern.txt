@@ -1,0 +1,24 @@
+Pixelwise Studio is hiring a Frontend Developer Intern!
+
+We design and build websites for D2C brands. You'll work with our design team to ship pixel-perfect, accessible interfaces.
+
+Responsibilities:
+• Turn Figma designs into responsive React components
+• Integrate REST APIs from our backend team
+• Fix UI bugs reported by QA
+
+Must have:
+• Good knowledge of React and modern JavaScript (ES6+)
+• Comfortable with TypeScript
+• Responsive layouts with CSS / Tailwind CSS
+
+Good to have:
+• Experience with Next.js
+• Familiarity with Figma
+• Basic understanding of web accessibility (WCAG)
+
+Who can apply:
+• Only 2027 batch students are eligible
+• Remote, but you must be available for 3 months (May–July 2026)
+
+Apply at careers@pixelwise.example

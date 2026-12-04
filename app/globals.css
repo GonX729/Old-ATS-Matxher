@@ -1,0 +1,52 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root { color-scheme: light; }
+html { -webkit-text-size-adjust: 100%; }
+body {
+  @apply min-h-screen text-ink antialiased;
+  background-color: #f8f7f2;
+}
+:focus-visible { outline: 2px solid #20835f; outline-offset: 2px; border-radius: 4px; }
+
+@layer components {
+  .btn {
+    @apply inline-flex items-center justify-center gap-2 rounded-xl px-5 py-2.5 text-sm font-semibold transition-all disabled:cursor-not-allowed disabled:opacity-60 min-h-[42px];
+  }
+  .btn-primary {
+    @apply btn border border-cobalt-700 bg-cobalt-600 text-white shadow-sm hover:bg-cobalt-700;
+  }
+  .btn-secondary {
+    @apply btn border border-line bg-white text-ink shadow-sm hover:border-cobalt-500 hover:bg-cobalt-50;
+  }
+  .btn-ghost {
+    @apply btn px-3 text-ink-soft hover:bg-emerald-100/60;
+  }
+  .btn-sm { @apply px-3.5 py-1.5 min-h-[34px] text-[13px]; }
+
+  .input {
+    @apply block w-full rounded-xl border border-line bg-white px-4 py-2.5 text-[15px] text-ink backdrop-blur-sm placeholder:text-ink-muted focus:border-cobalt-500 focus:bg-white focus:outline-none focus:ring-2 focus:ring-cobalt-200;
+    box-shadow: inset 0 1px 2px rgba(16, 36, 24, 0.04);
+  }
+  .label { @apply mb-1.5 block text-sm font-medium text-ink-soft; }
+
+  .card {
+    @apply rounded-2xl border border-line bg-white;
+    box-shadow: 0 2px 6px rgba(16, 36, 24, 0.04);
+  }
+
+  .box-parallelogram {
+    @apply card flex h-full flex-col justify-between p-5 transition-transform duration-150 hover:-translate-y-0.5;
+  }
+
+  .h-section { @apply text-base font-semibold text-ink; }
+}
+
+@media print {
+  body { background: #fff !important; }
+  aside, header, nav, .no-print { display: none !important; }
+  main { max-width: 100% !important; padding: 0 !important; margin: 0 !important; }
+  #resume-print-area { display: block !important; max-height: none !important; overflow: visible !important; }
+  #resume-print-area article { box-shadow: none !important; ring: 0 !important; border: none !important; max-width: 100% !important; padding: 0 !important; }
+}

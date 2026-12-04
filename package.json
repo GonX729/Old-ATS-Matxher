@@ -1,0 +1,35 @@
+{
+  "name": "roledraft",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "next dev -p 3000",
+    "build": "next build",
+    "start": "node scripts/validate-startup.mjs && next start -p 3000",
+    "start:demo": "node scripts/validate-startup.mjs --demo && next start -H 127.0.0.1 -p 3000",
+    "db:migrate": "node scripts/migrate.mjs",
+    "render:fixture": "node scripts/render-fixture.mjs",
+    "latex:service": "node scripts/latex-service.mjs",
+    "test": "vitest run",
+    "test:e2e": "node scripts/e2e.mjs"
+  },
+  "dependencies": {
+    "@supabase/supabase-js": "^2.120.0",
+    "cheerio": "^1.2.0",
+    "ipaddr.js": "^2.5.0",
+    "jose": "^6.2.19",
+    "mammoth": "^1.13.0",
+    "next": "^15.5.29",
+    "pg": "^8.23.1",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "autoprefixer": "^10.7.1",
+    "postcss": "^8.5.34",
+    "tailwindcss": "^3.4.19",
+    "vitest": "^5.1.2"
+  }
+}

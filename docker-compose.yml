@@ -1,0 +1,28 @@
+# Local stack: Postgres + app (demo mode unless OPENROUTER_API_KEY is set).
+services:
+  db:
+    image: postgres:16
+    environment:
+      POSTGRES_USER: postgres
+      POSTGRES_PASSWORD: postgres
+    volumes: ["./scripts/setup-local-db.sh:/docker-entrypoint-initdb.d/10-setup.sh:ro"]
+    ports: ["127.0.0.1:${ROLEDRAFT_DB_PORT:-5432}:5432"]
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -h 127.0.0.1 -U postgres -d postgres"]
+      interval: 2s
+      timeout: 3s
+      retries: 20
+  app:
+    build: .
+    command: ["sh", "-c", "node scripts/validate-startup.mjs --demo && node scripts/migrate.mjs && node node_modules/next/dist/bin/next start -p 3000"]
+    depends_on:
+      db:
+        condition: service_healthy
+    ports: ["127.0.0.1:3000:3000"]
+    environment:
+      APP_URL: http://localhost:3000
+      DATABASE_URL: postgres://roledraft:roledraft@db:5432/roledraft
+      SESSION_SECRET: "${SESSION_SECRET:?Set SESSION_SECRET to a random value of at least 32 characters}"
+      AUTH_PROVIDER: local
+      ALLOW_DEV_LOGIN: "1"
+      OPENROUTER_API_KEY: ${OPENROUTER_API_KEY:-}

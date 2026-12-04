@@ -1,0 +1,9 @@
+out/
+node_modules/
+.next/
+.env
+.env.*
+!.env.example
+test-results/
+*.zip
+*.bundle
