@@ -26,7 +26,9 @@ const args = process.argv.slice(2);
 
   const out = args[0] || path.join(__dirname, 'ibm-internship-reel.mp4');
   const ff = spawn('ffmpeg', ['-v', 'error', '-y', '-f', 'image2pipe', '-framerate', String(FPS), '-c:v', 'png', '-i', '-',
-    '-f', 'lavfi', '-i', 'anullsrc=r=44100:cl=stereo', '-shortest',
+    ...(require('fs').existsSync(path.join(__dirname, 'voiceover-amrut.mp3'))
+      ? ['-i', path.join(__dirname, 'voiceover-amrut.mp3'), '-af', 'apad', '-t', String(dur), '-b:a', '192k']
+      : ['-f', 'lavfi', '-i', 'anullsrc=r=44100:cl=stereo', '-shortest']),
     '-c:v', 'libx264', '-preset', 'slow', '-crf', '17', '-pix_fmt', 'yuv420p', '-c:a', 'aac', '-movflags', '+faststart', out],
     { stdio: ['pipe', 'inherit', 'inherit'] });
   const n = Math.round(dur * FPS);
