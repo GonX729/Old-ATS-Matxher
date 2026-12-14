@@ -1,0 +1,189 @@
+<!doctype html>
+<html lang="hi-Latn"><head><meta charset="utf-8">
+<style>
+@font-face{font-family:'Mont';font-weight:800;src:url(fonts/montserrat-latin-800-normal.woff2) format('woff2')}
+@font-face{font-family:'Inter';font-weight:600;src:url(fonts/inter-600-normal.woff2) format('woff2')}
+@font-face{font-family:'Inter';font-weight:700;src:url(fonts/inter-700-normal.woff2) format('woff2')}
+@font-face{font-family:'Mono';font-weight:500;src:url(fonts/jetbrains-mono-latin-500-normal.woff2) format('woff2')}
+*{margin:0;padding:0;box-sizing:border-box}
+:root{--bg:#070b1a;--ink:#f3f5fb;--mute:#9aa3bf;--blue:#4c8dff;--yel:#ffd23f;--grn:#3ddc84;--card:#111a33;--line:#24305a}
+html,body{width:1080px;height:1920px;overflow:hidden;background:var(--bg)}
+#root{position:relative;width:1080px;height:1920px;overflow:hidden;background:radial-gradient(1200px 900px at 50% 38%,#12204a 0%,var(--bg) 70%)}
+#grid{position:absolute;inset:-120px;background-image:linear-gradient(var(--line) 1.5px,transparent 1.5px),linear-gradient(90deg,var(--line) 1.5px,transparent 1.5px);background-size:120px 120px;opacity:.35;
+  -webkit-mask-image:radial-gradient(800px 900px at 50% 45%,#000 30%,transparent 80%)}
+#glow{position:absolute;width:900px;height:900px;left:90px;top:400px;border-radius:50%;background:radial-gradient(circle,rgba(76,141,255,.28),transparent 65%)}
+.scene{position:absolute;left:0;top:0;width:1080px;height:1920px;opacity:0}
+.c{position:absolute;left:100px;width:880px;text-align:center}
+.kicker{font:700 46px/1.2 'Inter';color:var(--blue);letter-spacing:.02em}
+.big{font:800 128px/1.0 'Mont';color:var(--ink);letter-spacing:-.02em}
+.mid{font:800 84px/1.08 'Mont';color:var(--ink);letter-spacing:-.01em}
+.body{font:600 50px/1.3 'Inter';color:var(--ink)}
+.mute{color:var(--mute)}
+.yel{color:var(--yel)} .blue{color:var(--blue)}
+.strip{display:inline-block;background:var(--yel);color:#0a0d1c;font:800 62px/1 'Mont';padding:26px 34px;border-radius:14px;transform-origin:50% 50%}
+.word{display:inline-block}
+.pill{display:inline-flex;align-items:center;gap:20px;border:3px solid var(--grn);color:var(--grn);font:700 46px/1 'Inter';padding:22px 34px;border-radius:999px;letter-spacing:.06em}
+.dot{width:22px;height:22px;border-radius:50%;background:var(--grn);box-shadow:0 0 24px var(--grn)}
+.card{position:absolute;left:130px;width:820px;height:178px;background:var(--card);border:2px solid var(--line);border-radius:28px;display:flex;align-items:center;gap:36px;padding:0 40px}
+.ico{flex:none;width:104px;height:104px;border-radius:24px;background:rgba(76,141,255,.14);display:flex;align-items:center;justify-content:center}
+.card .t{font:700 50px/1.15 'Inter';color:var(--ink);text-align:left}
+.chips{position:absolute;left:100px;width:880px;display:flex;flex-wrap:wrap;justify-content:center;gap:22px}
+.chip{font:700 44px/1 'Mono';color:var(--ink);background:var(--card);border:2px solid var(--blue);padding:22px 30px;border-radius:16px}
+.cal{position:absolute;left:300px;width:480px;height:520px;border-radius:40px;background:#fff;overflow:hidden;box-shadow:0 30px 80px rgba(0,0,0,.5)}
+.cal .top{height:150px;background:#ff4757;color:#fff;font:800 76px/150px 'Mont';text-align:center;letter-spacing:.08em}
+.cal .num{font:800 300px/370px 'Mont';color:#0a0d1c;text-align:center;letter-spacing:-.04em}
+#bar{position:absolute;left:100px;top:1560px;width:880px;height:8px;border-radius:8px;background:rgba(255,255,255,.12);overflow:hidden}
+#barf{width:100%;height:100%;background:var(--blue);transform-origin:0 50%;transform:scaleX(0)}
+</style></head>
+<body>
+<div id="root">
+  <div id="grid"></div>
+  <div id="glow"></div>
+
+  <!-- 1 hook -->
+  <div class="scene" id="s1">
+    <div class="c kicker" style="top:430px" id="s1k">ENGINEERING STUDENTS,</div>
+    <div class="c mid" style="top:560px" id="s1a"><span class="word">apna</span> <span class="word">resume</span></div>
+    <div class="c big yel" style="top:680px" id="s1b">STRONG</div>
+    <div class="c mid" style="top:830px" id="s1c">karna hai?</div>
+    <div class="c" style="top:1120px"><span class="strip" id="s1s" style="line-height:1.15;font-size:66px">Ye opportunity<br>miss mat karna!</span></div>
+  </div>
+
+  <!-- 2 announcement -->
+  <div class="scene" id="s2">
+    <div class="c kicker" style="top:420px" id="s2k">IBM SKILLSBUILD</div>
+    <div class="c mid" style="top:520px" id="s2a">Winter Internship</div>
+    <div class="c big blue" style="top:640px;font-size:230px" id="s2y">2026</div>
+    <div class="c" style="top:1000px"><span class="pill" id="s2p"><span class="dot" id="s2d"></span>REGISTRATIONS OPEN</span></div>
+  </div>
+
+  <!-- 3 benefits -->
+  <div class="scene" id="s3">
+    <div class="c mid" style="top:300px" id="s3h">Bilkul <span class="yel">FREE</span> milega:</div>
+    <div class="card" style="top:500px" id="b1"><div class="ico">
+      <svg width="64" height="64" viewBox="0 0 64 64" fill="none" stroke="#4c8dff" stroke-width="5" stroke-linejoin="round"><circle cx="32" cy="26" r="16"/><path d="M22 38l-6 20 10-5 6 8 4-16M42 38l6 20-10-5"/><path d="M25 26l5 5 9-10"/></svg>
+      </div><div class="t">IBM Digital Credentials</div></div>
+    <div class="card" style="top:710px" id="b2"><div class="ico">
+      <svg width="64" height="64" viewBox="0 0 64 64" fill="none" stroke="#4c8dff" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"><path d="M20 18L6 32l14 14M44 18l14 14-14 14M37 12L27 52"/></svg>
+      </div><div class="t">Hands-on Projects</div></div>
+    <div class="card" style="top:920px" id="b3"><div class="ico">
+      <svg width="64" height="64" viewBox="0 0 64 64" fill="none" stroke="#4c8dff" stroke-width="5" stroke-linecap="round"><circle cx="22" cy="20" r="9"/><circle cx="44" cy="24" r="7"/><path d="M6 54c0-10 7-17 16-17s16 7 16 17M38 40c10-2 20 4 20 14"/></svg>
+      </div><div class="t">Expert Mentorship</div></div>
+    <div class="card" style="top:1130px" id="b4"><div class="ico" style="font:800 64px/1 'Mont';color:#4c8dff">2</div>
+      <div class="t">Academic Credits</div></div>
+  </div>
+
+  <!-- 4 eligibility -->
+  <div class="scene" id="s4">
+    <div class="c kicker" style="top:340px" id="s4k">KAUN APPLY KAR SAKTA HAI?</div>
+    <div class="c mid" style="top:440px" id="s4h">Sabhi engineering &amp; technical branches</div>
+    <div class="chips" style="top:760px" id="chips">
+      <span class="chip">CSE</span><span class="chip">IT</span><span class="chip">ECE</span><span class="chip">EEE</span>
+      <span class="chip">Mechanical</span><span class="chip">Civil</span><span class="chip">AI / ML</span><span class="chip">Data Science</span>
+      <span class="chip">Chemical</span><span class="chip">+ more</span>
+    </div>
+  </div>
+
+  <!-- 5 deadline -->
+  <div class="scene" id="s5">
+    <div class="c kicker" style="top:300px;color:#ff4757" id="s5k">LAST DATE</div>
+    <div class="cal" style="top:400px" id="cal"><div class="top">DEC</div><div class="num">15</div></div>
+    <div class="c" style="top:1000px;display:flex;justify-content:center;align-items:center;gap:36px" id="s5t">
+      <svg width="150" height="150" viewBox="0 0 150 150"><circle cx="75" cy="75" r="66" fill="none" stroke="#f3f5fb" stroke-width="8"/>
+        <line id="hh" x1="75" y1="75" x2="75" y2="40" stroke="#ffd23f" stroke-width="10" stroke-linecap="round"/>
+        <line id="mh" x1="75" y1="75" x2="75" y2="22" stroke="#f3f5fb" stroke-width="7" stroke-linecap="round"/>
+        <circle cx="75" cy="75" r="8" fill="#f3f5fb"/></svg>
+      <div style="text-align:left"><div class="mid" style="font-size:96px">4:00 PM</div><div class="body mute">shaam 4 baje tak</div></div>
+    </div>
+    <div class="c body yel" style="top:1300px" id="s5w">Jaldi apply karo!</div>
+  </div>
+
+  <!-- 6 CTA -->
+  <div class="scene" id="s6">
+    <svg class="c" style="top:300px;left:440px;width:200px" width="200" height="200" viewBox="0 0 200 200" id="arrow"><path d="M100 180V30M45 85l55-55 55 55" fill="none" stroke="#ffd23f" stroke-width="18" stroke-linecap="round" stroke-linejoin="round"/></svg>
+    <div class="c mid" style="top:580px" id="s6a">Application form chahiye?</div>
+    <div class="c body" style="top:800px" id="s6b">Bio mein diye gaye</div>
+    <div class="c" style="top:900px"><span class="pill" id="s6p" style="border-color:#25d366;color:#25d366;font-size:52px">
+      <svg width="54" height="54" viewBox="0 0 54 54"><path d="M27 4a22 22 0 0 0-19 33L5 49l12-3A22 22 0 1 0 27 4z" fill="none" stroke="#25d366" stroke-width="5" stroke-linejoin="round"/></svg>WhatsApp channel</span></div>
+    <div class="c body" style="top:1040px" id="s6c">ko join kar lo!</div>
+    <div class="c strip" style="top:1240px;left:290px;width:500px" id="s6s">LINK IN BIO</div>
+  </div>
+
+  <div id="bar"><div id="barf"></div></div>
+</div>
+<script src="gsap.min.js"></script>
+<script>
+const tl = gsap.timeline({paused:true});
+const $ = s => document.querySelector(s);
+const show = (id, at) => tl.set(id, {opacity:1}, at);
+const out = (id, at) => tl.to(id, {opacity:0, y:-60, duration:.35, ease:'power2.in'}, at);
+const up = (sel, at, o={}) => tl.from(sel, Object.assign({opacity:0, y:70, duration:.55, ease:'power3.out'}, o), at);
+
+const T = [0, 3.8, 7.6, 13.0, 16.6, 20.4, 24.4];   // scene boundaries (s)
+tl.to('#barf', {scaleX:1, duration:T[6], ease:'none'}, 0);
+tl.to('#grid', {y:120, duration:T[6], ease:'none'}, 0);
+tl.to('#glow', {scale:1.15, duration:2.4, yoyo:true, repeat:9, ease:'sine.inOut'}, 0);
+
+// 1 hook
+show('#s1', 0);
+up('#s1k', .1, {y:40});
+up('#s1a .word', .35, {stagger:.12});
+tl.from('#s1b', {opacity:0, scale:1.8, duration:.5, ease:'back.out(2)'}, .8);
+tl.to('#s1b', {textShadow:'0 0 40px rgba(255,210,63,.7)', duration:.4, yoyo:true, repeat:1}, 1.3);
+up('#s1c', 1.15);
+tl.from('#s1s', {opacity:0, scale:.4, rotation:-6, duration:.5, ease:'back.out(2.2)'}, 1.9);
+tl.to('#s1s', {rotation:-2, scale:1.05, duration:.15, yoyo:true, repeat:3}, 2.5);
+out('#s1', T[1]-.35);
+
+// 2 announcement
+show('#s2', T[1]);
+up('#s2k', T[1]+.05, {y:40});
+up('#s2a', T[1]+.25);
+tl.from('#s2y', {opacity:0, scale:.6, duration:.7, ease:'expo.out'}, T[1]+.5);
+tl.from('#s2p', {opacity:0, y:40, scale:.8, duration:.5, ease:'back.out(2)'}, T[1]+1.3);
+tl.to('#s2d', {scale:1.6, opacity:.4, duration:.4, yoyo:true, repeat:5, ease:'sine.inOut'}, T[1]+1.8);
+out('#s2', T[2]-.35);
+
+// 3 benefits
+show('#s3', T[2]);
+up('#s3h', T[2]+.05);
+['#b1','#b2','#b3','#b4'].forEach((b,i) => {
+  tl.from(b, {opacity:0, x: i%2 ? 200 : -200, duration:.55, ease:'power3.out'}, T[2]+.6+i*.75);
+  tl.from(b+' .ico', {scale:0, rotation:-90, duration:.5, ease:'back.out(2.4)'}, T[2]+.8+i*.75);
+});
+tl.to('#s3h .yel', {scale:1.15, display:'inline-block', duration:.2, yoyo:true, repeat:1}, T[2]+.6);
+out('#s3', T[3]-.35);
+
+// 4 eligibility
+show('#s4', T[3]);
+up('#s4k', T[3]+.05, {y:40});
+up('#s4h', T[3]+.3);
+tl.from('#chips .chip', {opacity:0, scale:.3, duration:.35, ease:'back.out(2.5)', stagger:.12}, T[3]+.9);
+out('#s4', T[4]-.35);
+
+// 5 deadline
+show('#s5', T[4]);
+up('#s5k', T[4]+.05, {y:40});
+tl.from('#cal', {opacity:0, y:-300, rotation:-12, duration:.7, ease:'bounce.out'}, T[4]+.2);
+up('#s5t', T[4]+1.0);
+tl.fromTo('#mh', {rotation:0, svgOrigin:'75 75'}, {rotation:720, svgOrigin:'75 75', duration:1.3, ease:'power2.inOut'}, T[4]+1.1);
+tl.fromTo('#hh', {rotation:0, svgOrigin:'75 75'}, {rotation:120, svgOrigin:'75 75', duration:1.3, ease:'power2.inOut'}, T[4]+1.1);
+up('#s5w', T[4]+2.3);
+tl.to('#cal', {x:-10, duration:.06, yoyo:true, repeat:7}, T[4]+2.5);
+out('#s5', T[5]-.35);
+
+// 6 CTA
+show('#s6', T[5]);
+up('#s6a', T[5]+.05);
+up('#s6b', T[5]+.5);
+tl.from('#s6p', {opacity:0, scale:.6, duration:.5, ease:'back.out(2)'}, T[5]+.8);
+up('#s6c', T[5]+1.1);
+tl.from('#arrow', {opacity:0, y:80, duration:.5, ease:'power3.out'}, T[5]+1.4);
+tl.to('#arrow', {y:-40, duration:.4, yoyo:true, repeat:5, ease:'sine.inOut'}, T[5]+1.9);
+tl.from('#s6s', {opacity:0, scale:.5, duration:.45, ease:'back.out(2.2)'}, T[5]+1.6);
+
+window.DURATION = T[6];
+window.seek = t => { tl.seek(t, false); };
+tl.seek(0);
+</script>
+</body></html>
